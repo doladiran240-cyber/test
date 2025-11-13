@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .parent{
+        display: flex;
+        gap: 40px;
+        justify-content: center;
+        flex-wrap: wrap;
+        /* justify-content: space-ev    enly; */
+        
+            }
+    .child1,.child2,.child3,.child4{
+        background-color: #fafafa;
+        width: 350px;
+        height: 250px;
+        /* text-align: center; */
+        border-radius: 10px;
+        align-items: center;
+        padding: 20px;
+        box-shadow:    2px  2px 6px black;
+
+    }
+    .color{
+        color: lightblue;
+    }
+    .client{
+        text-align: center;
+        color: darkblue;
+        font-family: sans-serif;
+        font-weight: 700px;
+        font-size: 20px;
+    }
+    .span{
+        text-align: center;
+          font-family: sans-serif;
+        font-weight:bolder;
+        font-size: 30px;
+    }
+    hr{
+        width: 70px;
+      border: 1.5px solid darkblue;
+    }
+    .p{
+        text-align: center;
+    }
+    .jt{
+       background-color: blue;
+    }
+      .sr{
+       background-color: orange;
+    }
+      .am{
+       background-color: green;
+    }
+.jt,.sr,.am{
+    border-radius: 40px;
+     width: 50px;
+        height: 50px;
+        /* padding: 6px; */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-family: sans-serif;
+        font-weight: bolder;
+}
+.img{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+</style>
+<body>
+    <h4 class="client">CLIENT TESTIMONIALS</h4>
+    <div class="span"><span>What our </span><span class="color">Clients Say</span></div>
+    <p class="p">Hear from our satisfied client about their experience working with DLC Global Link</p>
+    <hr>
+    <div class="parent">
+        <div class="child1">
+            <p>⭐⭐⭐⭐⭐</p>
+            <p>"Working with DLC Global Link was a game-changer for our project.Their attention to detail, commitment to deadlines, and proactive problem-solving set them apart. 
+                The result? A smoothly executed construction project that exceeded our expectations."</p>
+               
+               <div class="img">
+                 <div class="jt"><p>JT</p>
+                </div>
+                  <b class="bt">John Thompson <br>  <b>Project Manager</b></b>
+              
+                </div>
+        </div>
+        <div class="child2">
+                  <span>⭐⭐⭐⭐⭐</span>
+            <p>"Working with DLC Global Link was a game-changer for our project.Their attention to detail, commitment to deadlines, and proactive problem-solving set them apart. 
+                The result? A smoothly executed construction project that exceeded our expectations."</p>
+                <div class="img">
+                 <div class="sr">SR</div>
+                   <b>Sarah Richard <br>  <b>CEO</b></b>
+                </div>
+        </div>
+ 
+        <div class="child3">
+                  <span>⭐⭐⭐⭐⭐</span>
+            <p>"Working with DLC Global Link was a game-changer for our project.Their attention to detail, commitment to deadlines, and proactive problem-solving set them apart. 
+                The result? A smoothly executed construction project that exceeded our expectations."</p>
+                 <div class="img">
+                 <div class="am">AM</div>
+                   <b>Alex Mitchell <br>  <b>Facility Manager</b></b>
+               
+                </div>
+        </div>
+    </div>
+</body>
+</html>

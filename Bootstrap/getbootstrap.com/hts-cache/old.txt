@@ -1,0 +1,2 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+12:01:14	123/123	------	200	untouched ('OK')	text/plain	etag:W/%2263a72c31-7a%22	https://getbootstrap.com/robots.txt		(from )

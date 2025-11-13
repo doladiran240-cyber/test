@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+.navbar{
+    display: flex;
+    background-color: black;
+    justify-content: space-around;
+    padding: 15px 0px;
+    align-items: center;
+}
+.logo h2{
+    color: #ffffff;
+    font-family: sans-serif;
+    font-weight: bolder;
+}
+.navbar ul{
+    display: flex;
+   gap: 20px;
+}
+.navbar ul li{
+    list-style-type: none;
+    color: white;
+}
+.navbar ul li a {
+    color: white;
+   
+    text-decoration: none;
+}
+.btn{
+    background-color: transparent;
+    color: white;
+    border-radius: 50px;
+    width: 90px;
+    height: 30px;
+    border: 2px solid white;
+}
+</style>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+             <h2>Lendex</h2>
+             <!-- <img src="IMG_5325.HEIC" alt=""> -->
+        </div>
+        <ul>
+            <li><a href="#">Services</a></li>
+              <li><a href="#">Project</a></li>
+                <li><a href="#">About</a></li>
+        </ul>
+        <div><button class="btn">Contact</button></div>
+    </nav>
+</body>
+</html>

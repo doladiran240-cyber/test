@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    h1{
+        text-align: center;
+        color: navy;
+        font-family: sans-serif;
+    }
+    .parent{
+        border: 3px solid black;
+        display: flex;
+       padding: 10px;
+       gap: 70px;
+       align-items: center;
+       justify-content: center;
+       flex-wrap: wrap;
+       height: 150px;
+    }
+    .first,.sec,.third,.four,.fifth{
+        background-color: lightblue;
+        border: 2px darkblue solid;
+        width: 200px;
+        height: 40px;
+        flex-wrap: wrap;
+        text-align: center;
+        /* padding: 15px; */
+        border-radius: 10px;
+     padding-top: 20px;
+     font-weight: bold;
+     color: rgb(11, 11, 34);
+    }
+    .perfect{
+        border: dashed 2px black;
+        height: 100px;
+        padding: 40px;
+        background-color: rgb(248, 245, 245);
+    }
+    .perfect span{
+        border: solid black 2px;
+        text-align: center;
+        padding: 10px;
+       display: flex;
+       width: 250px;
+       margin:auto;
+       margin-top: 20px;
+       justify-content: center;
+       align-items: center;
+    }
+    span{
+        text-align: center;
+    }
+</style>
+<body>
+  <H1 class="h1">
+    FLEXBOX PRACTICE EXERCISE
+  </H1>  
+ <b>
+    <h2>1. Basic Flex Layout</h2>   
+ </b> 
+  <p>
+    Below are several boxes aranged with flexbox.Adjust the container properties to see how justify-content, align items, flex-wrap, and flex-direction change the layout.
+  </p>
+  <div class="parent">
+    <div class="first">Box 1</div>
+    <div class="sec">Box 2</div>
+    <div class="third">Box 3</div>
+    <div class="four">Box 4</div>
+    <div class="fifth">Box 5</div>
+  </div>
+<h2>
+  <b>
+    2. Centering with Flexbox
+  </b>
+    
+</h2>
+<p>
+    Use Flexbox to center the content below both horizontal and vertically.
+  </p>
+  <div class="perfect">
+    <span><b>I Am Perferctly Centered</b></span>
+  </div>
+  <h3>
+    <b>
+       3. Challenge Section 
+    </b>
+  </h3> <ol >
+   <li> Change flex-direction to column and observe the layout.</li>
+   <li> Use justify-content with values like space-between,center, and flex-end</li> 
+   <li> Use align-items to align boxes vertically</li>
+   <li> Make the layout responsive by reducing the width of each box and using flex-wrap: wrap.</li>
+   <li> Create one more flex container with three boxes inside it, aligned at the bottom.</li>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title>
+</head>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+    }
+
+    .services {
+        display: grid;
+
+        grid-template-columns: repeat(3 1fr);
+        grid-template-columns: 400px 400px 400px;
+        gap: 20px;
+
+        color: rgb(63, 38, 38);
+        font-size: 20px;
+    }
+
+    .display {
+        display: grid;
+        gap: 20px;
+        grid-template-columns: repeat(3 1fr);
+        grid-template-columns: 400px 400px 400px;
+        color: rgb(63, 38, 38);
+        font-size: 20px;
+    }
+
+    .digit {
+        background-color: #f3eec0;
+    }
+
+    .creative {
+        background-color: rgb(252, 252, 252)
+    }
+
+    .interior {
+          background-color: #f3eec0;
+
+    }
+#ser{
+     background-color: rgb(252, 252, 252)
+}
+    .interior,
+    .creative,
+    .digit {
+        border: 2px solid darkgoldenrod;
+        padding: 20px;
+    }
+    .services p{
+       text-align: center;
+    }
+    h2{
+        text-align: center;
+    }
+    #Support{
+             background-color: #f3eec0;
+    }
+    #photo{
+     background-color: rgb(252, 252, 252);
+    }
+       @media screen and (max-width:1024px) {
+    .services{
+        grid-template-columns: 1fr 1fr ;
+    }
+   }
+   @media screen and (max-width:786px) {
+    .services{
+        grid-template-columns: 1fr ;
+    }
+   }
+</style>
+
+<body>
+    <p style="text-align: center;">OUR SERVICES</p>
+    <H2> World Best IT-Services We Provide</H2>
+    <div class="services">
+        <div class="digit">
+            <p>☎️</p>
+             <p>Digital Services</p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Corporis, ex?
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, laboriosam.
+        </div>
+        <div class="creative">
+            <p>🛒</p>
+            <p>Creative Ideas</p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Corporis, ex?
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, laboriosam.
+        </div>
+        <div class="interior">
+            <p>🎗️</p>
+              <p>Interior Design</p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, illum.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, laboriosam.
+        </div>
+         <div class="digit" id="ser">
+                <p>🧧</p>
+              <p>Online Services</p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, laboriosam.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, laboriosam.
+        </div>
+        <div class="creative" id="Support">
+                <p>🦺</p>
+              <p>Unlimited Support</p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Corporis, ex?
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, laboriosam.
+        </div>
+        <div class="interior" id="photo">
+                <p>📸</p>
+              <p>Photography</p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, illum.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, laboriosam.
+        </div>
+    </div>
+
+</body>
+
+</html>

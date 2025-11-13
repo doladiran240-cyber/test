@@ -1,0 +1,20 @@
+Download an Android emulator:
+
+Go to https://www.bluestacks.com
+
+(or use https://www.ldplayer.net
+)
+
+Install the emulator on your laptop.
+
+Open the emulator – it will look like a phone screen.
+
+Go to the Play Store (inside the emulator).
+
+Sign in with your Google account.
+
+Search for “WhatsApp Messenger” and install it.
+
+Open WhatsApp in the emulator.
+
+Verify your phone number:

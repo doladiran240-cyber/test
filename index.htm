@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        background-color: rgb(163, 163, 235);
+    }
+    .nav{
+        display: flex;
+        /* gap: 20px; */
+     background-color: white;
+     padding: 10px;
+    
+    }
+        /* .nav .menu ul li{
+            align-items: center;
+            justify-content: center;
+        } */
+    .menu ul li{
+        text-align: center;
+    }
+    ul{
+        display: flex;
+        /* padding: 20px; */
+        
+    }
+    ul li{
+        list-style-type: none;
+        padding: 10px;
+       
+    }
+    .nav btn{
+        display: flex;
+    }
+    
+    .services {
+        display: grid;
+
+        grid-template-columns: repeat(3 1fr);
+        grid-template-columns: 400px 400px 400px;
+        gap: 20px;
+
+        color: rgb(63, 38, 38);
+        font-size: 20px;
+    }
+
+    .display {
+        display: grid;
+        gap: 20px;
+        grid-template-columns: repeat(3 1fr);
+        grid-template-columns: 400px 400px 400px;
+        color: rgb(63, 38, 38);
+        font-size: 20px;
+    }
+.digit, .creative,.interior{
+    background-color: white;
+    border-radius: 5px;
+    margin-top: 40px;
+    padding: 40px;
+ margin-left: 10px;
+    
+}
+    .img{
+        border-radius: 70px;
+        width: 50px;
+        height: 50px;
+        display: flex;
+    }
+   .img1 .sr{
+    padding-left: 10px;
+    }
+    .img1{
+        display: flex;
+    }
+    .first{
+        background-color: blue;
+        border-radius: 50px;
+        border: 2px solid skyblue;
+        color: white;
+        padding: 10px;
+    }
+    .second{
+        background-color: lightgrey;
+        border-radius: 50px;
+        color: white;
+        padding: 10px;
+        border: none;
+    }
+    .menu{
+        display: flex;
+        align-items: center;
+        justify-content:space-around;
+        margin: auto;
+    }
+    .logo{
+        font-size: 20px;
+    }
+    .interior{
+         transition-property: all;
+     transition-duration: 0.5s;
+     transition-timing-function: linear;
+    }
+     .interior:hover{
+border-radius: 30px;
+background-color: rgb(198, 170, 224);
+border: 2px dashed blue;
+    }
+       .digit{
+         transition-property: all;
+     transition-duration: 0.5s;
+     transition-timing-function: linear;
+    }
+     .digit:hover{
+border-radius: 30px;
+background-color: rgb(198, 170, 224);
+border: 2px dashed blue;
+color: whitesmoke;
+box-shadow: -10px -10px 25px rgb(0, 0, 0);
+    }
+       .interior{
+         transition-property: all;
+     transition-duration: 0.5s;
+     transition-timing-function: linear;
+    }
+     .interior:hover{
+border-radius: 30px;
+background-color: rgb(158, 82, 230);
+border: 2px dashed blue;
+color: white;
+box-shadow: -10px -10px 25px black;
+    }
+       .creative{
+         transition-property: all;
+     transition-duration: 0.5s;
+     transition-timing-function: linear;
+    }
+     .creative:hover{
+border-radius: 30px;
+background-color: rgb(189, 170, 206);
+border: 2px dashed blue;
+color: whitesmoke;
+box-shadow: -10px -10px 25px black;
+    }
+    @keyframes bounce {
+        0%{
+transform: translateY(0px);
+color: red;
+        }
+          25%{
+transform: translateY(-30px);
+color: purple;
+        }
+          50%{
+transform: translateY(30px);
+color: green;
+        }
+          100%{
+transform: translateY(0px);
+color: red;
+        }
+    }
+    .find{
+        animation-duration: 2s;
+        animation-timing-function: ease;
+        animation-iteration-count: infinite;
+        animation-name: bounce;
+    }
+</style>
+<body>
+   <div class="nav">
+    <div class="logo">
+        <h2>Loom</h2>
+    </div>
+    <div class="menu">
+        <ul>
+            <li>Use Cases</li>
+             <li>For Buisness</li>
+              <li>Resources</li>
+              <li>Company</li>
+              <li>Pricing</li>
+              <li>Sign In</li>
+            
+        </ul>
+         
+</div>
+ <div class="btn">
+            <button class="first">Get loom for free</button>
+               <button class="second">Contact Sales</button>
+        </div>    
+      </div>
+       <div class="services">
+        <div class="digit">
+            <div class="img1">
+                <img src="images (3).jpg" alt="" class="img">
+                  <div class="sr">Kieran Flangan  <br>Vp of Marketing</div>
+                
+            </div>
+          
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Corporis, ex?
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, laboriosam.</p>
+
+        </div>
+        <div class="creative">
+        <div class="img1">
+                <img src="images (2).jpg" alt="" class="img">
+                  <div class="sr">Kieran Flangan  <br>Vp of Marketing</div>
+                
+            </div>
+          
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Corporis, ex?
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, laboriosam.</p>
+
+        </div>
+        <div class="interior">
+             <div class="img1">
+                <img src="images (1).jpg" alt="" class="img">
+                  <div class="sr">Kieran Flangan  <br>Vp of Marketing</div>
+                
+            </div>
+          
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, illum.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, laboriosam.
+        </div>
+         <div class="digit">
+             <div class="img1">
+                <img src="images (4).jpg" alt="" class="img">
+                  <div class="sr">Kieran Flangan  <br>Vp of Marketing</div>
+                
+            </div>
+          
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, laboriosam.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, laboriosam.
+        </div>
+        <div class="creative">
+             <div class="img1">
+                <img src="images.jpg" alt="" class="img">
+                  <div class="sr">Kieran Flangan  <br>Vp of Marketing</div>
+                
+            </div>
+          
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Corporis, ex?
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, laboriosam.
+        </div>
+        <div class="interior">
+             <div class="img1">
+                <img src="images (3).jpg" alt="" class="img">
+                  <div class="sr">Kieran Flangan  <br>Vp of Marketing</div>
+                
+            </div>
+          
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, illum.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, laboriosam.
+        </div>
+    </div> 
+    <h1 class="find">Kelvin is a boy</h1>
+</body>
+</html>
